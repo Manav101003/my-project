@@ -1,0 +1,33 @@
+.outerbox{
+    background-color: rgb(226, 225, 225);
+    padding: 50px;
+    border: 1px rgb(187, 182, 182);
+    align-content: center;
+}
+.innerbox{
+    background-color: white;
+    align-content: center;
+    padding-bottom: 50px;
+    align-content: center;
+    border-radius: 10px;
+}
+#btn1{
+    background-color: green;
+    color: rgb(246, 250, 252);
+    width: 300px;
+    height: 40px;
+    border-style: hidden;
+    border-radius: 10px;
+}
+#btn2{
+    background-color: red;
+    color: white;
+    width: 300px;
+    height: 40px;
+    border-style: hidden;
+    border-radius: 10px;
+}
+body{
+    color: rgb(106, 156, 32);
+    text-align: center;
+}
